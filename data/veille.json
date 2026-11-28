@@ -1,6 +1,11 @@
 {
-  "updated": "2026-11-28T06:56:49+00:00",
+  "updated": "2026-11-28T19:42:52+00:00",
   "leaks": [
+    {
+      "source": "Frichti",
+      "date": "28 novembre 2026",
+      "description": "Nouvelle fuite de données répertoriée."
+    },
     {
       "source": "Todoist",
       "date": "26 novembre 2026",
@@ -9,11 +14,6 @@
     {
       "source": "Toulouse MEETT",
       "date": "26 novembre 2026",
-      "description": "Nouvelle fuite de données répertoriée."
-    },
-    {
-      "source": "Interservices",
-      "date": "24 novembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     }
   ],
