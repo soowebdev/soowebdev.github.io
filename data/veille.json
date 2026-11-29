@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T06:23:37+00:00",
+  "updated": "2026-11-29T20:07:50+00:00",
   "leaks": [
     {
       "source": "Frichti",
@@ -29,9 +29,9 @@
       "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLS..."
     },
     {
-      "name": "fxceless/victory-fork",
-      "url": "https://github.com/fxceless/victory-fork",
-      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No..."
+      "name": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with..."
     }
   ]
 }
