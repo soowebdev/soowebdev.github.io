@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-01T01:27:22+00:00",
+  "updated": "2026-12-02T01:39:41+00:00",
   "leaks": [
     {
-      "source": "Buffalo Grill",
-      "date": "30 novembre 2026",
+      "source": "Devesset",
+      "date": "1 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     },
     {
-      "source": "CHU de Bordeaux",
-      "date": "30 novembre 2026",
+      "source": "Eurexpo Lyon",
+      "date": "1 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     },
     {
-      "source": "Direct Optic",
-      "date": "30 novembre 2026",
+      "source": "Gravières",
+      "date": "1 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     }
   ],
   "repos": [
     {
-      "name": "trustno1-coder/VIctory-NVIDIA",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLS..."
+      "name": "QuixiAI/nvdriver",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "description": "Pas de description."
     },
     {
-      "name": "alesha-pro/llm.asm",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with..."
+      "name": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests t..."
     },
     {
-      "name": "nexu-io/opengame",
-      "url": "https://github.com/nexu-io/opengame",
-      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Cla..."
+      "name": "readmet3xt-lab/foxhound",
+      "url": "https://github.com/readmet3xt-lab/foxhound",
+      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GP..."
     }
   ]
 }
