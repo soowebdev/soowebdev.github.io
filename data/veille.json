@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-02T01:39:41+00:00",
+  "updated": "2026-12-03T06:37:03+00:00",
   "leaks": [
     {
+      "source": "EasyPara",
+      "date": "2 décembre 2026",
+      "description": "Nouvelle fuite de données répertoriée."
+    },
+    {
+      "source": "Espace Produits Bio",
+      "date": "2 décembre 2026",
+      "description": "Nouvelle fuite de données répertoriée."
+    },
+    {
       "source": "Devesset",
-      "date": "1 décembre 2026",
-      "description": "Nouvelle fuite de données répertoriée."
-    },
-    {
-      "source": "Eurexpo Lyon",
-      "date": "1 décembre 2026",
-      "description": "Nouvelle fuite de données répertoriée."
-    },
-    {
-      "source": "Gravières",
       "date": "1 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     }
@@ -24,14 +24,14 @@
       "description": "Pas de description."
     },
     {
-      "name": "gary23w/f-ck_data_brokers",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests t..."
+      "name": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机"
     },
     {
-      "name": "readmet3xt-lab/foxhound",
-      "url": "https://github.com/readmet3xt-lab/foxhound",
-      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GP..."
+      "name": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, ..."
     }
   ]
 }
