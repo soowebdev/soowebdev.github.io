@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-04T07:37:28+00:00",
+  "updated": "2026-12-04T20:29:45+00:00",
   "leaks": [
     {
-      "source": "Socram Banque",
-      "date": "3 décembre 2026",
+      "source": "Coupon Network",
+      "date": "4 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     },
     {
-      "source": "Tudigo",
-      "date": "3 décembre 2026",
+      "source": "Plateforme de dématérialisation administrative en Gironde (restant à identifier)",
+      "date": "4 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     },
     {
-      "source": "EasyPara",
-      "date": "2 décembre 2026",
+      "source": "Yazio",
+      "date": "4 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     }
   ],
