@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T20:29:45+00:00",
+  "updated": "2026-12-05T06:45:45+00:00",
   "leaks": [
     {
       "source": "Coupon Network",
@@ -12,7 +12,7 @@
       "description": "Nouvelle fuite de données répertoriée."
     },
     {
-      "source": "Yazio",
+      "source": "Infomaniak",
       "date": "4 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     }
@@ -29,9 +29,9 @@
       "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows..."
     },
     {
-      "name": "Nwflower/Reims-Go",
-      "url": "https://github.com/Nwflower/Reims-Go",
-      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机"
+      "name": "luka0x12/Lyra",
+      "url": "https://github.com/luka0x12/Lyra",
+      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 306..."
     }
   ]
 }
