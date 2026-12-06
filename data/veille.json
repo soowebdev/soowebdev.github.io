@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-06T06:33:07+00:00",
+  "updated": "2026-12-06T20:03:15+00:00",
   "leaks": [
+    {
+      "source": "Avatacar",
+      "date": "6 décembre 2026",
+      "description": "Nouvelle fuite de données répertoriée."
+    },
     {
       "source": "Coupon Network",
       "date": "4 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     },
     {
-      "source": "Plateforme de dématérialisation administrative en Gironde (restant à identifier)",
-      "date": "4 décembre 2026",
-      "description": "Nouvelle fuite de données répertoriée."
-    },
-    {
-      "source": "Infomaniak",
+      "source": "Gironde Numérique",
       "date": "4 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     }
@@ -24,14 +24,14 @@
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, ..."
     },
     {
-      "name": "mxhm11cr/WSM",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows..."
-    },
-    {
       "name": "gamingwithhomie/larp",
       "url": "https://github.com/gamingwithhomie/larp",
       "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit ..."
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows..."
     }
   ]
 }
