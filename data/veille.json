@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:03:51+00:00",
+  "updated": "2026-12-06T06:33:07+00:00",
   "leaks": [
     {
       "source": "Coupon Network",
@@ -29,9 +29,9 @@
       "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows..."
     },
     {
-      "name": "luka0x12/Lyra",
-      "url": "https://github.com/luka0x12/Lyra",
-      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 306..."
+      "name": "gamingwithhomie/larp",
+      "url": "https://github.com/gamingwithhomie/larp",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit ..."
     }
   ]
 }
