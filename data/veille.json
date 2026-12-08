@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T07:02:14+00:00",
+  "updated": "2026-12-08T01:33:57+00:00",
   "leaks": [
     {
       "source": "Avatacar",
@@ -19,8 +19,8 @@
   ],
   "repos": [
     {
-      "name": "wrong-nebula/forma",
-      "url": "https://github.com/wrong-nebula/forma",
+      "name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, ..."
     },
     {
