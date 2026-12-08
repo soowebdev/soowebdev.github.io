@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T01:33:57+00:00",
+  "updated": "2026-12-08T17:52:55+00:00",
   "leaks": [
     {
       "source": "Avatacar",
@@ -21,7 +21,7 @@
     {
       "name": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, ..."
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender:..."
     },
     {
       "name": "larpcity/larp",
