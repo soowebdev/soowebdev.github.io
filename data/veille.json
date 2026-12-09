@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:52:55+00:00",
+  "updated": "2026-12-09T03:27:08+00:00",
   "leaks": [
     {
       "source": "Avatacar",
@@ -19,19 +19,19 @@
   ],
   "repos": [
     {
-      "name": "wrong-nebula/sculta",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender:..."
-    },
-    {
       "name": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
       "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit ..."
     },
     {
-      "name": "mxhm11cr/WSM",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows..."
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything"
+    },
+    {
+      "name": "MiniMax-AI/MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "description": "Pas de description."
     }
   ]
 }
