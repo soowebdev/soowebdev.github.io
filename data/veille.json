@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-09T03:27:08+00:00",
+  "updated": "2026-12-09T20:14:38+00:00",
   "leaks": [
     {
-      "source": "Avatacar",
-      "date": "6 décembre 2026",
+      "source": "Bonjour la fuite",
+      "date": "9 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     },
     {
-      "source": "Coupon Network",
-      "date": "4 décembre 2026",
+      "source": "Imo Direct",
+      "date": "9 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     },
     {
-      "source": "Gironde Numérique",
-      "date": "4 décembre 2026",
+      "source": "La Maison des Travaux",
+      "date": "9 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     }
   ],
@@ -29,9 +29,9 @@
       "description": "Game-Anything: Play Games. Learn Anything"
     },
     {
-      "name": "MiniMax-AI/MFlashKV",
-      "url": "https://github.com/MiniMax-AI/MFlashKV",
-      "description": "Pas de description."
+      "name": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "description": "Curated list of awesome Claude trading resources."
     }
   ]
 }
