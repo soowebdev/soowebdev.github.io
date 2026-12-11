@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-10T13:42:25+00:00",
+  "updated": "2026-12-11T08:59:42+00:00",
   "leaks": [
     {
-      "source": "Bonjour la fuite",
-      "date": "9 décembre 2026",
+      "source": "Biopath Laboratoires",
+      "date": "10 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     },
     {
-      "source": "Imo Direct",
-      "date": "9 décembre 2026",
+      "source": "Clermont Métropole",
+      "date": "10 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     },
     {
-      "source": "La Maison des Travaux",
-      "date": "9 décembre 2026",
+      "source": "Click Outil",
+      "date": "10 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     }
   ],
@@ -21,17 +21,17 @@
     {
       "name": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit ..."
+      "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp"
+    },
+    {
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "description": "Open an app. You're in iOS."
     },
     {
       "name": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything"
-    },
-    {
-      "name": "RitOnchain/awesome-claude-trading",
-      "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "description": "Curated list of awesome Claude trading resources."
     }
   ]
 }
