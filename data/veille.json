@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-12T05:28:04+00:00",
+  "updated": "2026-12-12T21:47:38+00:00",
   "leaks": [
     {
+      "source": "9gag",
+      "date": "12 décembre 2026",
+      "description": "Nouvelle fuite de données répertoriée."
+    },
+    {
+      "source": "Direction Générale du Trésor",
+      "date": "12 décembre 2026",
+      "description": "Nouvelle fuite de données répertoriée."
+    },
+    {
       "source": "Biopath Laboratoires",
-      "date": "10 décembre 2026",
-      "description": "Nouvelle fuite de données répertoriée."
-    },
-    {
-      "source": "Clermont Métropole",
-      "date": "10 décembre 2026",
-      "description": "Nouvelle fuite de données répertoriée."
-    },
-    {
-      "source": "Click Outil",
       "date": "10 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     }
