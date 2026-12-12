@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T08:59:42+00:00",
+  "updated": "2026-12-12T05:28:04+00:00",
   "leaks": [
     {
       "source": "Biopath Laboratoires",
@@ -19,11 +19,6 @@
   ],
   "repos": [
     {
-      "name": "larpcity/larp",
-      "url": "https://github.com/larpcity/larp",
-      "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp"
-    },
-    {
       "name": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
       "description": "Open an app. You're in iOS."
@@ -32,6 +27,11 @@
       "name": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything"
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ran..."
     }
   ]
 }
