@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T21:47:38+00:00",
+  "updated": "2026-12-13T12:23:44+00:00",
   "leaks": [
     {
       "source": "9gag",
@@ -24,14 +24,14 @@
       "description": "Open an app. You're in iOS."
     },
     {
-      "name": "HKUDS/Game-Anything",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "description": "Game-Anything: Play Games. Learn Anything"
-    },
-    {
       "name": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ran..."
+    },
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "description": "Curated list of awesome Claude trading resources."
     }
   ]
 }
