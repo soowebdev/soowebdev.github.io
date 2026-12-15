@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-14T07:29:42+00:00",
+  "updated": "2026-12-15T09:45:26+00:00",
   "leaks": [
     {
-      "source": "Coopérative U",
-      "date": "13 décembre 2026",
+      "source": "123 Magnet",
+      "date": "14 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     },
     {
-      "source": "9gag",
-      "date": "12 décembre 2026",
+      "source": "Alltricks",
+      "date": "14 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     },
     {
-      "source": "Direction Générale du Trésor",
-      "date": "12 décembre 2026",
+      "source": "Alpine",
+      "date": "14 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     }
   ],
@@ -29,9 +29,9 @@
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ran..."
     },
     {
-      "name": "RitOnchain/awesome-claude-trading",
-      "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "description": "Curated list of awesome Claude trading resources."
+      "name": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trad..."
     }
   ]
 }
