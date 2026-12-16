@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-15T09:45:26+00:00",
+  "updated": "2026-12-16T05:42:33+00:00",
   "leaks": [
     {
-      "source": "123 Magnet",
-      "date": "14 décembre 2026",
+      "source": "CDiscount",
+      "date": "15 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     },
     {
-      "source": "Alltricks",
-      "date": "14 décembre 2026",
+      "source": "Cotral Lab",
+      "date": "15 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     },
     {
-      "source": "Alpine",
-      "date": "14 décembre 2026",
+      "source": "Darjeeling",
+      "date": "15 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     }
   ],
   "repos": [
     {
-      "name": "tiann/iDroid",
-      "url": "https://github.com/tiann/iDroid",
-      "description": "Open an app. You're in iOS."
+      "name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th..."
     },
     {
       "name": "51bodila/all-uncensored-ai",
@@ -29,9 +29,9 @@
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ran..."
     },
     {
-      "name": "51bodila/quant-trading-math",
-      "url": "https://github.com/51bodila/quant-trading-math",
-      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trad..."
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free re..."
     }
   ]
 }
