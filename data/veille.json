@@ -1,6 +1,11 @@
 {
-  "updated": "2026-12-20T11:48:17+00:00",
+  "updated": "2026-12-20T17:00:10+00:00",
   "leaks": [
+    {
+      "source": "Itch.io",
+      "date": "20 décembre 2026",
+      "description": "Nouvelle fuite de données répertoriée."
+    },
     {
       "source": "Birkenstock",
       "date": "19 décembre 2026",
@@ -8,11 +13,6 @@
     },
     {
       "source": "Cycle Tyres",
-      "date": "19 décembre 2026",
-      "description": "Nouvelle fuite de données répertoriée."
-    },
-    {
-      "source": "Le Cyclo",
       "date": "19 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     }
