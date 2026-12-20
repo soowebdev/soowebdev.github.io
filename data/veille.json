@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T04:11:39+00:00",
+  "updated": "2026-12-20T11:48:17+00:00",
   "leaks": [
     {
       "source": "Birkenstock",
@@ -29,9 +29,9 @@
       "description": "Pas de description."
     },
     {
-      "name": "saadkamal/opensky",
-      "url": "https://github.com/saadkamal/opensky",
-      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your deskto..."
+      "name": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
     }
   ]
 }
