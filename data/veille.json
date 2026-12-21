@@ -1,6 +1,11 @@
 {
-  "updated": "2026-12-21T04:42:10+00:00",
+  "updated": "2026-12-21T14:35:59+00:00",
   "leaks": [
+    {
+      "source": "Darty",
+      "date": "21 décembre 2026",
+      "description": "Nouvelle fuite de données répertoriée."
+    },
     {
       "source": "Itch.io",
       "date": "20 décembre 2026",
@@ -9,11 +14,6 @@
     {
       "source": "Meet5",
       "date": "20 décembre 2026",
-      "description": "Nouvelle fuite de données répertoriée."
-    },
-    {
-      "source": "Birkenstock",
-      "date": "19 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     }
   ],
