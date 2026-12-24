@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T22:41:08+00:00",
+  "updated": "2026-12-24T05:25:15+00:00",
   "leaks": [
     {
       "source": "Commune de Versailles",
@@ -19,19 +19,19 @@
   ],
   "repos": [
     {
-      "name": "anthropics/rattle",
-      "url": "https://github.com/anthropics/rattle",
-      "description": "Pas de description."
-    },
-    {
       "name": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
       "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
     },
     {
-      "name": "jonathanmuller/NoModem",
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE pho..."
+      "name": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers..."
+    },
+    {
+      "name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies."
     }
   ]
 }
