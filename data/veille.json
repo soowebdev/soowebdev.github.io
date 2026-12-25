@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T22:35:58+00:00",
+  "updated": "2026-12-25T05:08:34+00:00",
   "leaks": [
     {
       "source": "Ankama Shop",
@@ -29,9 +29,9 @@
       "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers..."
     },
     {
-      "name": "Bndrwe/bob",
-      "url": "https://github.com/Bndrwe/bob",
-      "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies."
+      "name": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your scree..."
     }
   ]
 }
