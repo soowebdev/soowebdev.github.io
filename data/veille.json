@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T12:39:31+00:00",
+  "updated": "2026-12-26T21:31:36+00:00",
   "leaks": [
     {
       "source": "Banque Centrale du Luxembourg",
@@ -24,14 +24,14 @@
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
     },
     {
-      "name": "21ar/open-ui",
-      "url": "https://github.com/21ar/open-ui",
-      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers..."
-    },
-    {
       "name": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust"
+    },
+    {
+      "name": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers..."
     }
   ]
 }
