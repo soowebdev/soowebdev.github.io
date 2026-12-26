@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T22:35:43+00:00",
+  "updated": "2026-12-26T05:06:30+00:00",
   "leaks": [
     {
       "source": "Ankama Shop",
@@ -19,11 +19,6 @@
   ],
   "repos": [
     {
-      "name": "the-shop/mitnc",
-      "url": "https://github.com/the-shop/mitnc",
-      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
-    },
-    {
       "name": "yetone/alma",
       "url": "https://github.com/yetone/alma",
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
@@ -32,6 +27,11 @@
       "name": "21ar/open-ui",
       "url": "https://github.com/21ar/open-ui",
       "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers..."
+    },
+    {
+      "name": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust"
     }
   ]
 }
