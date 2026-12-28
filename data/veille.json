@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T21:58:27+00:00",
+  "updated": "2026-12-28T05:22:47+00:00",
   "leaks": [
     {
       "source": "Banque Centrale du Luxembourg",
@@ -29,9 +29,9 @@
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
     },
     {
-      "name": "21ar/open-ui",
-      "url": "https://github.com/21ar/open-ui",
-      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers..."
+      "name": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "description": "A code-first film studio written in Blood"
     }
   ]
 }
