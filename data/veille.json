@@ -1,18 +1,18 @@
 {
-  "updated": "2027-01-02T05:24:19+00:00",
+  "updated": "2027-01-02T13:15:26+00:00",
   "leaks": [
     {
-      "source": "Fitness Park",
-      "date": "28 décembre 2027",
+      "source": "La Seynoise des Eaux",
+      "date": "2 janvier 2027",
+      "description": "Nouvelle fuite de données répertoriée."
+    },
+    {
+      "source": "Société des eaux de l’ouest parisien (SEOP)",
+      "date": "2 janvier 2027",
       "description": "Nouvelle fuite de données répertoriée."
     },
     {
       "source": "ANTS",
-      "date": "31 décembre 2026",
-      "description": "Nouvelle fuite de données répertoriée."
-    },
-    {
-      "source": "Canal+",
       "date": "31 décembre 2026",
       "description": "Nouvelle fuite de données répertoriée."
     }
